@@ -12,17 +12,16 @@ const cors = require("cors")
 app.use(cors())
 
 mongoose.connect(process.env.MONGO_URI)
-.then(() => console.log("MongoDB Connected ✅"))
-.catch((err) => console.log(err));
+  .then(() => {
+    console.log("MongoDB Connected ✅");
 
-app.get("/", (req, res) => {
-  res.send("Skill Swap API Running 🚀");
-});
-
-app.listen(5000, () => {
-  console.log("Server running on port 5000");
-});
-
+    app.listen(5000, () => {
+      console.log("Server running on port 5000");
+    });
+  })
+  .catch((err) => {
+    console.error("MongoDB connection failed:", err);
+  });
 /*app.get("/create-user", async (req, res) => {
   const user = new User({
     name: "Himanshu",
