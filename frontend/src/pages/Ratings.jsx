@@ -18,7 +18,7 @@ function Ratings() {
 
   const fetchRatings = async () => {
     try {
-      const res = await axios.get(`http://localhost:5000/ratings/${userId}`, {
+      const res = await axios.get(`https://skill-swap-d57n.onrender.com/ratings/${userId}`, {
         headers: { Authorization: `Bearer ${token}` }
       })
       setRatingsData(res.data)

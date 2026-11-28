@@ -507,7 +507,7 @@ const LoginModal = ({ onClose, onRegister }) => {
   const handleLogin = async () => {
     try {
 
-      const res = await axios.post("http://localhost:5000/login", {
+      const res = await axios.post("https://skill-swap-d57n.onrender.com/login", {
         email,
         password
       })
@@ -672,7 +672,7 @@ const RegisterModal = ({ onClose, onLogin }) => {
 
     try {
 
-      await axios.post("http://localhost:5000/register", {
+      await axios.post("https://skill-swap-d57n.onrender.com/register", {
         name,
         email,
         password,

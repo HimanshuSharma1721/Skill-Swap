@@ -27,7 +27,7 @@ function Dashboard() {
 
   const fetchProfile = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/profile", {
+      const res = await axios.get("https://skill-swap-d57n.onrender.com/profile", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -41,7 +41,7 @@ function Dashboard() {
 
   const fetchMatches = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/match", {
+      const res = await axios.get("https://skill-swap-d57n.onrender.com/match", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -56,7 +56,7 @@ function Dashboard() {
   const sendSwapRequest = async (toId) => {
     try {
       await axios.post(
-        "http://localhost:5000/swap-request",
+        "https://skill-swap-d57n.onrender.com/swap-request",
         { to: toId },
         {
           headers: {
@@ -81,7 +81,7 @@ function Dashboard() {
   const handleEditSave = async () => {
     try {
       const res = await axios.put(
-        "http://localhost:5000/profile",
+        "https://skill-swap-d57n.onrender.com/profile",
         {
           name: editName,
           skillsOffered: editSkillsOffered

@@ -20,7 +20,7 @@ function SwapRequests() {
 
   const fetchRequests = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/swap-requests", {
+      const res = await axios.get("https://skill-swap-d57n.onrender.com/swap-requests", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -35,7 +35,7 @@ function SwapRequests() {
   const handleAccept = async (id) => {
     try {
       await axios.put(
-        `http://localhost:5000/swap-request/${id}/accept`,
+        `https://skill-swap-d57n.onrender.com/swap-request/${id}/accept`,
         {},
         {
           headers: {
@@ -60,7 +60,7 @@ function SwapRequests() {
   const handleReject = async (id) => {
     try {
       await axios.put(
-        `http://localhost:5000/swap-request/${id}/reject`,
+        `https://skill-swap-d57n.onrender.com/swap-request/${id}/reject`,
         {},
         {
           headers: {
